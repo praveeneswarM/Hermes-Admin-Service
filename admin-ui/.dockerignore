@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+.env
+.git
+.vscode
+npm-debug.log
+docker-compose.yml
+Dockerfile
+PROJECT_AUDIT.md
+IMPLEMENTATION_STATUS.md
+TASKS_REMAINING.md
+ARCHITECTURE.md
+DEPLOYMENT.md
+README.md
