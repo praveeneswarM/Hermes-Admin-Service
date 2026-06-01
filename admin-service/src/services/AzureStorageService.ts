@@ -9,8 +9,8 @@ import { config } from '../config';
 
 export class AzureStorageService {
   private blobServiceClient: BlobServiceClient | null = null;
-  private accountName: string = '';
-  private accountKey: string = '';
+  private accountName: string = process.env.AZURE_STORAGE_ACCOUNT_NAME || '';
+  private accountKey: string = process.env.AZURE_STORAGE_ACCOUNT_KEY || '';
 
   constructor() {
     if (config.azureStorageConnectionString) {
